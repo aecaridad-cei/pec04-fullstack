@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Montserrat:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"tertiary-fixed":"#fee084","on-surface":"#e5e2e1","on-secondary-fixed-variant":"#474746","on-background":"#e5e2e1","secondary-fixed-dim":"#c8c6c5","on-primary-fixed-variant":"#574500","on-tertiary-fixed-variant":"#564500","secondary":"#c8c6c5","on-primary":"#3c2f00","on-primary-container":"#554300","surface-variant":"#353534","primary":"#f2ca50","on-error":"#690005","surface-container-highest":"#353534","surface-container-lowest":"#0e0e0e","surface-container-low":"#1c1b1b","error":"#ffb4ab","on-tertiary-fixed":"#231b00","on-primary-fixed":"#241a00","surface-dim":"#131313","surface-tint":"#e9c349","error-container":"#93000a","outline-variant":"#4d4635","on-tertiary-container":"#544300","outline":"#99907c","surface":"#131313","tertiary-container":"#ccb15a","inverse-on-surface":"#313030","tertiary-fixed-dim":"#e1c46b","primary-container":"#d4af37","on-tertiary":"#3c2f00","secondary-fixed":"#e5e2e1","surface-bright":"#393939","secondary-container":"#474746","primary-fixed":"#ffe088","on-secondary-container":"#b7b5b4","on-secondary":"#303030","on-surface-variant":"#d0c5af","surface-container":"#201f1f","inverse-surface":"#e5e2e1","tertiary":"#e9cc72","on-error-container":"#ffdad6","inverse-primary":"#735c00","on-secondary-fixed":"#1b1b1c","background":"#131313","primary-fixed-dim":"#e9c349","surface-container-high":"#2a2a2a"},borderRadius:{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},spacing:{"space-md":"1rem","gutter-mobile":"1rem","space-sm":"0.5rem","margin-mobile":"1.25rem","space-xs":"0.25rem","margin":"3rem","space-lg":"1.5rem","gutter":"1.5rem","space-xl":"2.5rem"},fontFamily:{"label-sm":["Montserrat"],"body-md":["Inter"],"label-md":["Montserrat"],"headline-sm":["Montserrat"],"label-lg":["Montserrat"],"headline-lg":["Montserrat"],"display-lg":["Montserrat"],"body-lg":["Inter"],"body-sm":["Inter"],"headline-md":["Montserrat"],"display-lg-mobile":["Montserrat"]},fontSize:{"label-sm":["10px",{lineHeight:"14px",letterSpacing:"0.1em",fontWeight:"700"}],"body-md":["15px",{lineHeight:"24px",letterSpacing:"0.01em",fontWeight:"400"}],"label-md":["12px",{lineHeight:"16px",letterSpacing:"0.08em",fontWeight:"600"}],"headline-sm":["20px",{lineHeight:"28px",letterSpacing:"0em",fontWeight:"500"}],"label-lg":["14px",{lineHeight:"20px",letterSpacing:"0.05em",fontWeight:"600"}],"headline-lg":["32px",{lineHeight:"40px",letterSpacing:"-0.01em",fontWeight:"600"}],"display-lg":["56px",{lineHeight:"64px",letterSpacing:"-0.02em",fontWeight:"700"}],"body-lg":["18px",{lineHeight:"28px",letterSpacing:"0em",fontWeight:"400"}],"body-sm":["13px",{lineHeight:"20px",letterSpacing:"0.01em",fontWeight:"400"}],"headline-md":["24px",{lineHeight:"32px",letterSpacing:"0em",fontWeight:"600"}],"display-lg-mobile":["36px",{lineHeight:"44px",letterSpacing:"-0.01em",fontWeight:"700"}]}}}}</script></head><body class="bg-background font-body-md text-on-surface antialiased"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.45)]"><div class="h-20 max-w-7xl mx-auto px-margin-mobile md:px-gutter lg:px-margin flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-sm"><img alt="Logo Barbería J&amp;M" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1UFc8AmgCkSLQGgWiKh726Z0ADgNMFHrSSkjrhaZIbbR92jiv3MQ36fo-gGcbCBq0CrK1wKdaIedNTCvq_OiAyD_0n2pjRnAE37F84MBwCrYwwF004u7fo41uSyLYct8IMvissGxPp-zv6Rt6whnCJlf1TIU6Ep6S2Noz9WIfL_dM6JXogq3FeLZ0MqlMQHesfKb8Cte_x2kNaChj2qq7x2-p4cWpG9hDNwpIbsR1LypAskSHc0NO0dIPd8"/><div class="flex flex-col"><span class="font-label-lg text-label-lg tracking-widest text-on-surface uppercase">J&amp;M</span><span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">Valencia</span></div></div><nav class="hidden md:flex items-center gap-space-lg" data-active-classes="text-primary border-b-2 border-primary"><a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors py-space-xs" data-path="inicio" href="#">Inicio</a><a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors py-space-xs" data-path="servicios" href="#">Servicios</a><a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors py-space-xs" data-path="barberos" href="#">Barberos</a><a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors py-space-xs" data-path="mis-citas" href="#">Mis Citas</a></nav><div class="flex items-center gap-space-md"><a class="inline-flex items-center justify-center bg-primary-container text-on-primary-fixed hover:bg-primary font-label-md text-label-md uppercase tracking-wider px-space-md py-space-sm rounded-lg transition-all shadow-[0_0_16px_rgba(212,175,55,0.25)]" data-path="agendar-cita" href="#">+ Agendar Cita</a><div class="flex items-center pl-space-xs"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-1 ring-primary/40" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPrR2N6g96fVtYdVSHfKRc3VlBnM80NM2215zTSqYNab6n44hIyV2o2mvavQyg3J7NVR-hAQntEkuHmPqBs-GlRqZeQi_MyFbOt0fRy5sXP6c-FRlXT_KmiyULCS_mrO60lMB9KUNqs_5hmp2GwH5aLmZ7xJJ5sq04oHL55VYvFO1TkOYCeJys1-pdXBreu5yZ6pCs9_Ozbqr2zLUo4JdHrV9hAZfmwegOwBksGsIqPDQ82GWHAvJK5g"/></div></div></div></header><main class="w-full pt-20 bg-background min-h-screen"><div class="flex flex-col w-full">
+<!-- Dynamic Glow Scrim Background Overlay -->
+<div class="relative w-full overflow-hidden pb-space-xl">
+<!-- Ambient Gold Radial Flare -->
+<div class="absolute top-12 left-1/2 -translate-x-1/2 w-[800px] h-[340px] bg-primary/5 rounded-full blur-[140px] pointer-events-none -z-10"></div>
+<div class="max-w-7xl mx-auto px-margin-mobile md:px-gutter lg:px-margin pt-space-lg">
+<!-- Top Meta Eyebrow & Headline -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-xl">
+<div class="space-y-space-xs max-w-2xl">
+<div class="flex items-center gap-space-xs">
+<span class="inline-block w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary">Atelier Valencia • Sistema de Reservas</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg md:text-display-lg text-on-surface tracking-tight">Agendar Nueva Cita</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Elige a tu profesional de confianza, el servicio ideal y tu franja horaria preferida con confirmación inmediata.</p>
+</div>
+<div class="hidden lg:flex items-center gap-space-sm bg-surface-container-high px-space-md py-space-xs rounded-xl shadow-md">
+<span class="material-symbols-outlined text-primary text-[20px]">verified_user</span>
+<span class="font-label-md text-label-md text-on-surface">Garantía de puntualidad J&amp;M</span>
+</div>
+</div>
+<!-- Stepper / Multi-step Progress Bar -->
+<nav aria-label="Progreso de Reserva" class="w-full bg-surface-container-low rounded-xl p-space-sm md:p-space-md mb-space-xl shadow-md">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-space-sm">
+<!-- Step 1 Complete/Active -->
+<div class="flex items-center gap-space-sm p-space-xs rounded-lg bg-surface-container transition-all">
+<div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-md text-label-md shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[18px]">check</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm uppercase text-primary tracking-wider truncate">Paso 01</span>
+<span class="font-label-md text-label-md text-on-surface truncate">Barbero</span>
+</div>
+</div>
+<!-- Step 2 Active -->
+<div class="flex items-center gap-space-sm p-space-xs rounded-lg bg-surface-container-highest transition-all">
+<div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-md text-label-md shrink-0 shadow-sm">
+              02
+            </div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm uppercase text-primary tracking-wider truncate">Paso 02</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold truncate">Servicio</span>
+</div>
+</div>
+<!-- Step 3 Active/Next -->
+<div class="flex items-center gap-space-sm p-space-xs rounded-lg bg-surface-container-low transition-all">
+<div class="w-8 h-8 rounded-full bg-surface-variant text-on-surface-variant flex items-center justify-center font-label-md text-label-md shrink-0">
+              03
+            </div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm uppercase text-outline tracking-wider truncate">Paso 03</span>
+<span class="font-label-md text-label-md text-on-surface-variant truncate">Fecha &amp; Hora</span>
+</div>
+</div>
+<!-- Step 4 Pending -->
+<div class="flex items-center gap-space-sm p-space-xs rounded-lg bg-surface-container-low transition-all">
+<div class="w-8 h-8 rounded-full bg-surface-variant text-on-surface-variant flex items-center justify-center font-label-md text-label-md shrink-0">
+              04
+            </div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm uppercase text-outline tracking-wider truncate">Paso 04</span>
+<span class="font-label-md text-label-md text-on-surface-variant truncate">Tus Datos</span>
+</div>
+</div>
+</div>
+</nav>
+<!-- Main Layout: 7 Cols Booking Form + 5 Cols Live Summary -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-start">
+<!-- Interactive Booking Form Container (7 Columns on Large Screens) -->
+<form class="lg:col-span-7 flex flex-col gap-space-xl" id="booking-form" onsubmit="event.preventDefault();">
+<!-- STEP 1: Barber Selection -->
+<section class="bg-surface-container rounded-xl p-space-md md:p-space-lg shadow-xl relative overflow-hidden">
+<div class="flex items-center justify-between mb-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="flex items-center justify-center w-7 h-7 rounded-full bg-primary/20 text-primary font-label-md text-label-md">1</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Selección de Barbero</h2>
+</div>
+<span class="font-label-sm text-label-sm uppercase text-primary tracking-widest bg-primary/10 px-space-xs py-1 rounded-full">3 Opciones</span>
+</div>
+<div aria-label="Elegir Barbero" class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm" id="barber-selector" role="radiogroup">
+<!-- Barber 1: María José (Selected) -->
+<div class="barber-card cursor-pointer group relative flex flex-col items-center text-center p-space-md rounded-xl bg-surface-container-high transition-all shadow-md active:scale-95 ring-2 ring-primary" onclick="selectBarber(this, 'María José', 'Master Barber &amp; Visagista')">
+<div class="relative mb-space-sm">
+<img class="w-16 h-16 rounded-full object-cover shadow-md grayscale group-hover:grayscale-0 transition-all" data-alt="Close up portrait of Maria Jose, a professional female Spanish master barber in an artisanal Valencia grooming atelier with warm directional lighting and matte black background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdu-UJcbNL9M4A0nsZLZHKHZv_fwBGDN-6xGx1a0mnp061yK8I-qNgRePXU9OfhZRNHoCKKhhWDZE5nGGZNtNChKKtke5tIJUE6GLxK4jo61cJRpNS1dBT_rgtEHADgiaX4WSiGi5lm0-KMHyRpkYNpWtgwiCwCVKN6-btxuIHJJJtshPtGGnfK8_UlfPmLE2naNelsQ08T1KPrfprID8H1sXLs6Z3q3Bvg6Z7fZl_rgWgAx34_pS6aw"/>
+<div class="absolute -bottom-1 -right-1 w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-md check-icon">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</div>
+</div>
+<h3 class="font-label-lg text-label-lg text-on-surface group-hover:text-primary transition-colors">María José</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1 mb-space-xs">Master &amp; Visagista</span>
+<div class="flex items-center gap-1 text-primary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span>5.0</span>
+<span class="text-outline font-normal">(184)</span>
+</div>
+</div>
+<!-- Barber 2: Javier Moreno -->
+<div class="barber-card cursor-pointer group relative flex flex-col items-center text-center p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container-high transition-all shadow-md active:scale-95" onclick="selectBarber(this, 'Javier Moreno', 'Fade &amp; Classic Cut Expert')">
+<div class="relative mb-space-sm">
+<img class="w-16 h-16 rounded-full object-cover shadow-md grayscale group-hover:grayscale-0 transition-all" data-alt="Portrait of Javier Moreno male Spanish barber with styled fade haircut and dark tailored apron inside dark aesthetic barbershop with vintage tools" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoQXmHUMUrCAqgK7JnxeCaNYPQ10WcxwDXHwqlc8diUi_FDnL3dIGblnBLshAKQV9sEH4qeAwcF-7wpBUb5lMlF2hcxZ7CQ7oEXFgTlOOrccWZ_Zid0GxctyPxQS6FwkaKHyGKr70OdYwhMnxYq0Fpjr_0wBTRQno8oTPBH-wsiSulBnBt36pvgC3jVdz3lNVKJHe-oLYmPe-VqBczioAoF9gk6EGP8HvZ1LAt6iujgl5d8cBCZlSUfg"/>
+<div class="hidden absolute -bottom-1 -right-1 w-6 h-6 rounded-full bg-primary text-on-primary items-center justify-center shadow-md check-icon">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</div>
+</div>
+<h3 class="font-label-lg text-label-lg text-on-surface group-hover:text-primary transition-colors">Javier Moreno</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1 mb-space-xs">Fade &amp; Classic Cut</span>
+<div class="flex items-center gap-1 text-primary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span>4.9</span>
+<span class="text-outline font-normal">(210)</span>
+</div>
+</div>
+<!-- Barber 3: Any Available -->
+<div class="barber-card cursor-pointer group relative flex flex-col items-center text-center justify-center p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container-high transition-all shadow-md active:scale-95" onclick="selectBarber(this, 'Cualquier Barbero', 'Primera cita disponible')">
+<div class="relative mb-space-sm">
+<div class="w-16 h-16 rounded-full bg-surface-variant flex items-center justify-center text-on-surface group-hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[32px]">bolt</span>
+</div>
+<div class="hidden absolute -bottom-1 -right-1 w-6 h-6 rounded-full bg-primary text-on-primary items-center justify-center shadow-md check-icon">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</div>
+</div>
+<h3 class="font-label-lg text-label-lg text-on-surface group-hover:text-primary transition-colors">Cualquiera</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1 mb-space-xs">Próximo disponible</span>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Mayor rapidez</span>
+</div>
+</div>
+</section>
+<!-- STEP 2: Service Selection -->
+<section class="bg-surface-container rounded-xl p-space-md md:p-space-lg shadow-xl relative">
+<div class="flex items-center justify-between mb-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="flex items-center justify-center w-7 h-7 rounded-full bg-primary/20 text-primary font-label-md text-label-md">2</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Selección de Servicio</h2>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Precios con IVA inc.</span>
+</div>
+<div class="flex flex-col gap-space-sm" id="service-selector">
+<!-- Service 1 (Selected) -->
+<div class="service-option cursor-pointer group flex items-center justify-between p-space-md rounded-xl bg-surface-container-high ring-2 ring-primary transition-all" onclick="selectService(this, 'Corte Caballero', 15.00, '30 min')">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-5 h-5 rounded-full bg-primary flex items-center justify-center shrink-0 radio-indicator">
+<div class="w-2 h-2 rounded-full bg-on-primary"></div>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-on-surface group-hover:text-primary transition-colors">Corte Caballero</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Lavado previo con masaje capilar, asesoría personalizada y peinado texturizado.</span>
+</div>
+</div>
+<div class="text-right shrink-0 pl-space-sm">
+<span class="font-headline-sm text-headline-sm text-primary font-semibold block">15,00 €</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center justify-end gap-1">
+<span class="material-symbols-outlined text-[14px]">schedule</span> 30 min
+                  </span>
+</div>
+</div>
+<!-- Service 2 -->
+<div class="service-option cursor-pointer group flex items-center justify-between p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container-high transition-all" onclick="selectService(this, 'Corte y Barba Signature', 20.00, '50 min')">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-5 h-5 rounded-full bg-surface-variant flex items-center justify-center shrink-0 radio-indicator">
+<div class="w-2 h-2 rounded-full bg-transparent"></div>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-2">
+<span class="font-label-lg text-label-lg text-on-surface group-hover:text-primary transition-colors">Corte y Barba Signature</span>
+<span class="bg-primary/20 text-primary text-[10px] font-label-sm px-2 py-0.5 rounded-full uppercase">Top</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Perfilado a navaja, toalla caliente aromatizada con eucalipto y corte integral.</span>
+</div>
+</div>
+<div class="text-right shrink-0 pl-space-sm">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary transition-colors block">20,00 €</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center justify-end gap-1">
+<span class="material-symbols-outlined text-[14px]">schedule</span> 50 min
+                  </span>
+</div>
+</div>
+<!-- Service 3 -->
+<div class="service-option cursor-pointer group flex items-center justify-between p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container-high transition-all" onclick="selectService(this, 'Recorte de Barba &amp; Ritual Toalla', 12.00, '25 min')">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-5 h-5 rounded-full bg-surface-variant flex items-center justify-center shrink-0 radio-indicator">
+<div class="w-2 h-2 rounded-full bg-transparent"></div>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-on-surface group-hover:text-primary transition-colors">Recorte de Barba &amp; Ritual de Toalla Caliente</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Afeitado tradicional con navaja artesana y aceites botánicos hidratantes.</span>
+</div>
+</div>
+<div class="text-right shrink-0 pl-space-sm">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary transition-colors block">12,00 €</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center justify-end gap-1">
+<span class="material-symbols-outlined text-[14px]">schedule</span> 25 min
+                  </span>
+</div>
+</div>
+<!-- Service 4 -->
+<div class="service-option cursor-pointer group flex items-center justify-between p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container-high transition-all" onclick="selectService(this, 'Tratamiento Capilar Purificante', 10.00, '15 min')">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-5 h-5 rounded-full bg-surface-variant flex items-center justify-center shrink-0 radio-indicator">
+<div class="w-2 h-2 rounded-full bg-transparent"></div>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-on-surface group-hover:text-primary transition-colors">Tratamiento Capilar Purificante</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Exfoliación suave del cuero cabelludo con tónico revitalizante de romero.</span>
+</div>
+</div>
+<div class="text-right shrink-0 pl-space-sm">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary transition-colors block">10,00 €</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center justify-end gap-1">
+<span class="material-symbols-outlined text-[14px]">schedule</span> 15 min
+                  </span>
+</div>
+</div>
+</div>
+</section>
+<!-- STEP 3: Date & Slot Selection -->
+<section class="bg-surface-container rounded-xl p-space-md md:p-space-lg shadow-xl relative">
+<div class="flex items-center justify-between mb-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="flex items-center justify-center w-7 h-7 rounded-full bg-primary/20 text-primary font-label-md text-label-md">3</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Fecha &amp; Franja Horaria</h2>
+</div>
+<span class="font-label-md text-label-md text-primary uppercase tracking-wider">Octubre 2024</span>
+</div>
+<!-- Weekly Strip Selector -->
+<div class="grid grid-cols-3 sm:grid-cols-6 gap-space-xs mb-space-lg" id="day-strip">
+<button class="date-chip flex flex-col items-center justify-center py-space-sm rounded-lg bg-surface-container-low hover:bg-surface-container-high transition-colors" onclick="selectDate(this, 'Lun 21 Oct')" type="button">
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant">Lun</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">21</span>
+</button>
+<button class="date-chip flex flex-col items-center justify-center py-space-sm rounded-lg bg-surface-container-low hover:bg-surface-container-high transition-colors" onclick="selectDate(this, 'Mar 22 Oct')" type="button">
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant">Mar</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">22</span>
+</button>
+<button class="date-chip flex flex-col items-center justify-center py-space-sm rounded-lg bg-surface-container-low hover:bg-surface-container-high transition-colors" onclick="selectDate(this, 'Mié 23 Oct')" type="button">
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant">Mié</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">23</span>
+</button>
+<!-- Thursday 24 Selected -->
+<button class="date-chip flex flex-col items-center justify-center py-space-sm rounded-lg bg-primary text-on-primary font-bold shadow-lg shadow-primary/20 scale-105 transition-transform" onclick="selectDate(this, 'Jue 24 Oct')" type="button">
+<span class="font-label-sm text-label-sm uppercase text-on-primary">Jue</span>
+<span class="font-headline-sm text-headline-sm text-on-primary">24</span>
+</button>
+<button class="date-chip flex flex-col items-center justify-center py-space-sm rounded-lg bg-surface-container-low hover:bg-surface-container-high transition-colors" onclick="selectDate(this, 'Vie 25 Oct')" type="button">
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant">Vie</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">25</span>
+</button>
+<button class="date-chip flex flex-col items-center justify-center py-space-sm rounded-lg bg-surface-container-low hover:bg-surface-container-high transition-colors" onclick="selectDate(this, 'Sáb 26 Oct')" type="button">
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant">Sáb</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">26</span>
+</button>
+</div>
+<!-- Time Slots Grid -->
+<div class="space-y-space-md">
+<!-- Morning Slots -->
+<div>
+<span class="font-label-sm text-label-sm uppercase text-outline tracking-wider block mb-space-xs flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">wb_sunny</span> Mañanas
+                </span>
+<div class="grid grid-cols-3 sm:grid-cols-6 gap-space-xs">
+<button class="time-slot py-2 text-center rounded bg-surface-container-low hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors" onclick="selectTime(this, '09:30')" type="button">09:30</button>
+<button class="time-slot py-2 text-center rounded bg-surface-container-low hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors" onclick="selectTime(this, '10:15')" type="button">10:15</button>
+<button class="time-slot py-2 text-center rounded bg-surface-container-low hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors" onclick="selectTime(this, '11:00')" type="button">11:00</button>
+<button class="time-slot py-2 text-center rounded bg-surface-container-low hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors" onclick="selectTime(this, '11:45')" type="button">11:45</button>
+<!-- Booked slot -->
+<div class="py-2 text-center rounded bg-surface-container-lowest text-outline line-through opacity-40 font-label-md text-label-md cursor-not-allowed select-none">12:30</div>
+<button class="time-slot py-2 text-center rounded bg-surface-container-low hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors" onclick="selectTime(this, '13:15')" type="button">13:15</button>
+</div>
+</div>
+<!-- Afternoon Slots -->
+<div>
+<span class="font-label-sm text-label-sm uppercase text-outline tracking-wider block mb-space-xs flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">nightlight</span> Tardes
+                </span>
+<div class="grid grid-cols-3 sm:grid-cols-6 gap-space-xs">
+<button class="time-slot py-2 text-center rounded bg-surface-container-low hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors" onclick="selectTime(this, '16:30')" type="button">16:30</button>
+<button class="time-slot py-2 text-center rounded bg-surface-container-low hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors" onclick="selectTime(this, '17:15')" type="button">17:15</button>
+<!-- Selected slot -->
+<button class="time-slot py-2 text-center rounded bg-primary text-on-primary font-bold font-label-md text-label-md shadow-md" onclick="selectTime(this, '17:30')" type="button">17:30</button>
+<button class="time-slot py-2 text-center rounded bg-surface-container-low hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors" onclick="selectTime(this, '18:15')" type="button">18:15</button>
+<button class="time-slot py-2 text-center rounded bg-surface-container-low hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors" onclick="selectTime(this, '19:00')" type="button">19:00</button>
+<button class="time-slot py-2 text-center rounded bg-surface-container-low hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors" onclick="selectTime(this, '19:45')" type="button">19:45</button>
+</div>
+</div>
+</div>
+</section>
+<!-- STEP 4: Personal Details & Special Requests -->
+<section class="bg-surface-container rounded-xl p-space-md md:p-space-lg shadow-xl relative">
+<div class="flex items-center justify-between mb-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="flex items-center justify-center w-7 h-7 rounded-full bg-primary/20 text-primary font-label-md text-label-md">4</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Datos del Cliente &amp; Peticiones</h2>
+</div>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Paso Final</span>
+</div>
+<div class="space-y-space-md">
+<!-- Name Input -->
+<div>
+<label class="font-label-sm text-label-sm uppercase text-on-surface-variant tracking-wider block mb-1" for="client-name">Nombre Completo *</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-3 text-outline text-[20px]">person</span>
+<input class="w-full bg-surface-container-lowest text-on-surface font-body-md text-body-md pl-10 pr-4 py-3 rounded-lg focus:outline-none focus:ring-1 focus:ring-primary focus:bg-surface-container-low transition-all" id="client-name" placeholder="Tu nombre y apellidos" type="text" value="Carlos Mendoza"/>
+</div>
+</div>
+<!-- Two Column Grid: Phone & Email -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div>
+<label class="font-label-sm text-label-sm uppercase text-on-surface-variant tracking-wider block mb-1" for="client-phone">Teléfono Móvil (WhatsApp) *</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-3 text-outline text-[20px]">call</span>
+<input class="w-full bg-surface-container-lowest text-on-surface font-body-md text-body-md pl-10 pr-4 py-3 rounded-lg focus:outline-none focus:ring-1 focus:ring-primary focus:bg-surface-container-low transition-all" id="client-phone" placeholder="+34 600 000 000" type="tel" value="+34 612 345 678"/>
+</div>
+</div>
+<div>
+<label class="font-label-sm text-label-sm uppercase text-on-surface-variant tracking-wider block mb-1" for="client-email">Correo Electrónico *</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-3 text-outline text-[20px]">alternate_email</span>
+<input class="w-full bg-surface-container-lowest text-on-surface font-body-md text-body-md pl-10 pr-4 py-3 rounded-lg focus:outline-none focus:ring-1 focus:ring-primary focus:bg-surface-container-low transition-all" id="client-email" placeholder="correo@ejemplo.com" type="email" value="carlos.m@example.com"/>
+</div>
+</div>
+</div>
+<!-- Notes / Special Requests -->
+<div>
+<label class="font-label-sm text-label-sm uppercase text-on-surface-variant tracking-wider block mb-1" for="client-notes">Notas o Peticiones Especiales</label>
+<textarea class="w-full bg-surface-container-lowest text-on-surface font-body-md text-body-md px-4 py-3 rounded-lg focus:outline-none focus:ring-1 focus:ring-primary focus:bg-surface-container-low transition-all resize-none" id="client-notes" placeholder="Indica detalles de piel sensible, estilo particular o alergias a cosméticos..." rows="3">Arreglo de barba con navaja para piel sensible, fade medio en laterales.</textarea>
+</div>
+<!-- SMS Reminder Checkbox -->
+<label class="flex items-center gap-space-sm cursor-pointer select-none pt-space-xs">
+<input checked="" class="w-4 h-4 rounded text-primary focus:ring-0 focus:ring-offset-0 bg-surface-container-lowest accent-primary cursor-pointer" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Recibir recordatorio gratuito vía WhatsApp 2 horas antes de la cita</span>
+</label>
+</div>
+</section>
+</form>
+<!-- Right Rail: Live Sticky Summary Drawer (5 Columns on Large Screens) -->
+<aside class="lg:col-span-5 lg:sticky lg:top-24 flex flex-col gap-space-md">
+<div class="bg-surface-container rounded-xl p-space-lg shadow-xl relative overflow-hidden">
+<!-- Subtle Gold Top Decorative Accent -->
+<div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-primary to-transparent opacity-80"></div>
+<div class="flex items-center justify-between pb-space-sm mb-space-md bg-surface-container-high -mx-space-lg -mt-space-lg p-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[22px]">event_available</span>
+<span class="font-label-lg text-label-lg uppercase tracking-wider text-on-surface">Resumen de tu Cita</span>
+</div>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-primary/10 text-primary uppercase">Cita #JM-492</span>
+</div>
+<!-- Recaps List -->
+<div class="space-y-space-md mb-space-lg">
+<!-- Barber Recap -->
+<div class="flex items-start justify-between gap-space-sm pb-space-xs">
+<div class="flex items-start gap-space-sm">
+<div class="p-2 rounded-lg bg-surface-container-high text-primary shrink-0">
+<span class="material-symbols-outlined text-[20px]">content_cut</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm uppercase text-outline tracking-wider block">Barbero Asignado</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold" id="summary-barber">María José</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant block">Master Barber &amp; Visagista</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Confirmado</span>
+</div>
+<!-- Service Recap -->
+<div class="flex items-start justify-between gap-space-sm pb-space-xs">
+<div class="flex items-start gap-space-sm">
+<div class="p-2 rounded-lg bg-surface-container-high text-primary shrink-0">
+<span class="material-symbols-outlined text-[20px]">dry</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm uppercase text-outline tracking-wider block">Servicio Seleccionado</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold" id="summary-service">Corte Caballero</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant block" id="summary-duration">Duración: 30 minutos</span>
+</div>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold" id="summary-service-price">15,00 €</span>
+</div>
+<!-- Date & Time Recap -->
+<div class="flex items-start justify-between gap-space-sm pb-space-xs">
+<div class="flex items-start gap-space-sm">
+<div class="p-2 rounded-lg bg-surface-container-high text-primary shrink-0">
+<span class="material-symbols-outlined text-[20px]">calendar_month</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm uppercase text-outline tracking-wider block">Fecha y Franja</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold" id="summary-datetime">Jueves 24 Octubre 2024</span>
+<span class="font-body-sm text-body-sm text-primary font-medium block" id="summary-slot">17:30 - 18:00 h</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline text-[18px]">lock</span>
+</div>
+<!-- Location Recap -->
+<div class="flex items-start gap-space-sm pb-space-xs">
+<div class="p-2 rounded-lg bg-surface-container-high text-primary shrink-0">
+<span class="material-symbols-outlined text-[20px]">store</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm uppercase text-outline tracking-wider block">Salón J&amp;M Valencia</span>
+<span class="font-body-sm text-body-sm text-on-surface">Carrer de Pintor Stolz, 30</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant block">46018 Nou Moles / Valencia</span>
+</div>
+</div>
+</div>
+<!-- Price & Payment Callout -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest mb-space-lg space-y-space-xs">
+<div class="flex justify-between items-center font-body-sm text-body-sm text-on-surface-variant">
+<span>Subtotal servicio</span>
+<span id="summary-subtotal">15,00 €</span>
+</div>
+<div class="flex justify-between items-center font-body-sm text-body-sm text-on-surface-variant">
+<span>Reserva Online</span>
+<span class="text-primary font-semibold">Gratis</span>
+</div>
+<div class="pt-space-xs flex justify-between items-baseline">
+<div>
+<span class="font-label-lg text-label-lg uppercase tracking-wider text-on-surface block font-bold">Total a Pagar</span>
+<span class="font-body-sm text-body-sm text-outline">Pago en el salón (Tarjeta / Bizum / Efectivo)</span>
+</div>
+<span class="font-headline-lg text-headline-lg text-primary font-bold" id="summary-total">15,00 €</span>
+</div>
+</div>
+<!-- CTA Actions -->
+<div class="flex flex-col gap-space-sm">
+<button class="w-full inline-flex items-center justify-center gap-space-xs bg-primary text-on-primary hover:bg-tertiary-fixed font-headline-sm text-headline-sm uppercase tracking-wider py-space-md px-space-lg rounded-xl font-bold shadow-lg shadow-primary/20 hover:shadow-primary/40 active:scale-95 transition-all" onclick="confirmAppointment()" type="button">
+<span>Confirmar Reserva</span>
+<span class="material-symbols-outlined text-[22px]">arrow_forward</span>
+</button>
+<a class="text-center font-label-md text-label-md uppercase tracking-wider text-outline hover:text-on-surface py-space-xs transition-colors" data-path="inicio" href="#">
+                Cancelar y volver al inicio
+              </a>
+</div>
+</div>
+<!-- Studio Location Mini Card with data-location -->
+<div class="bg-surface-container rounded-xl p-space-md shadow-md flex items-center gap-space-md">
+<div class="w-20 h-20 rounded-lg bg-cover bg-center shrink-0 shadow-inner" data-location="Carrer de Pintor Stolz, 30, Valencia, España" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBxXM-SnH9aYdZgqblz9zl9FifV5e53AiB0Cl_IdD99rDIDMooZ7gt370UVB1S-eYeOZKQ2AyRp-WUf191zWpvjm_3Q5yGnuivyzhM_msHO6M73mpavx-mD1h7G1CH6ntCU2UJ3aTKDa7ObS-hMTuOFVDKVw6OKOaxq0ZYAdlOr7DCru_IFdRmWdTraLZcISu7vKZhqpj8SYaL4ojP2i020sfg_n_nHnaCFiB8sGPtq0SPXlzo9FBW_Ww')"></div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[16px]">pin_drop</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">A 3 min de Metro Av. del Cid</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface font-semibold truncate">Barbería J&amp;M Atelier</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Aparcamiento cercano disponible en Plaza Obispo Amigó.</span>
+</div>
+</div>
+<!-- Trust Badges -->
+<div class="grid grid-cols-2 gap-space-sm">
+<div class="p-space-sm rounded-lg bg-surface-container-low flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">notifications_active</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Cancelación gratis hasta 2h antes</span>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container-low flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">wifi</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Café de especialidad &amp; Wi-Fi</span>
+</div>
+</div>
+</aside>
+</div>
+</div>
+</div>
+<!-- Notification Toast Modal on Booking (Client-side interactive demo) -->
+<div class="hidden fixed bottom-6 right-6 max-w-md z-50 bg-surface-container-highest rounded-xl p-space-md shadow-2xl ring-2 ring-primary" id="booking-toast">
+<div class="flex items-start gap-space-md">
+<div class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">verified</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-on-surface font-bold">¡Cita Reservada con Éxito!</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Hemos enviado el ticket de confirmación por email y WhatsApp a Carlos Mendoza.</p>
+<div class="mt-space-sm flex items-center gap-space-md">
+<a class="font-label-sm text-label-sm uppercase text-primary tracking-wider hover:underline" data-path="mis-citas" href="#">Ver en Mis Citas</a>
+<button class="font-label-sm text-label-sm uppercase text-outline hover:text-on-surface" onclick="document.getElementById('booking-toast').classList.add('hidden')" type="button">Cerrar</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive JavaScript logic for dynamic stepper and reactive Summary calculation -->
+<script>
+    let selectedBarberName = 'María José';
+    let selectedBarberRole = 'Master Barber & Visagista';
+    let selectedServiceName = 'Corte Caballero';
+    let selectedServiceDuration = '30 min';
+    let selectedPrice = 15.00;
+    let selectedDateStr = 'Jueves 24 Octubre 2024';
+    let selectedTimeStr = '17:30';
+
+    function selectBarber(el, name, role) {
+      document.querySelectorAll('.barber-card').forEach(card => {
+        card.classList.remove('ring-2', 'ring-primary', 'bg-surface-container-high');
+        card.classList.add('bg-surface-container-low');
+        const check = card.querySelector('.check-icon');
+        if (check) check.classList.add('hidden');
+      });
+      el.classList.add('ring-2', 'ring-primary', 'bg-surface-container-high');
+      el.classList.remove('bg-surface-container-low');
+      const check = el.querySelector('.check-icon');
+      if (check) check.classList.remove('hidden');
+
+      selectedBarberName = name;
+      selectedBarberRole = role;
+      document.getElementById('summary-barber').textContent = name;
+    }
+
+    function selectService(el, name, price, duration) {
+      document.querySelectorAll('.service-option').forEach(card => {
+        card.classList.remove('ring-2', 'ring-primary', 'bg-surface-container-high');
+        card.classList.add('bg-surface-container-low');
+        const radio = card.querySelector('.radio-indicator');
+        if (radio) {
+          radio.className = 'w-5 h-5 rounded-full bg-surface-variant flex items-center justify-center shrink-0 radio-indicator';
+          radio.innerHTML = '<div class="w-2 h-2 rounded-full bg-transparent"></div>';
+        }
+      });
+      el.classList.add('ring-2', 'ring-primary', 'bg-surface-container-high');
+      el.classList.remove('bg-surface-container-low');
+      const radio = el.querySelector('.radio-indicator');
+      if (radio) {
+        radio.className = 'w-5 h-5 rounded-full bg-primary flex items-center justify-center shrink-0 radio-indicator';
+        radio.innerHTML = '<div class="w-2 h-2 rounded-full bg-on-primary"></div>';
+      }
+
+      selectedServiceName = name;
+      selectedServiceDuration = duration;
+      selectedPrice = price;
+
+      document.getElementById('summary-service').textContent = name;
+      document.getElementById('summary-duration').textContent = 'Duración: ' + duration;
+      const formattedPrice = price.toFixed(2).replace('.', ',') + ' €';
+      document.getElementById('summary-service-price').textContent = formattedPrice;
+      document.getElementById('summary-subtotal').textContent = formattedPrice;
+      document.getElementById('summary-total').textContent = formattedPrice;
+    }
+
+    function selectDate(el, dateText) {
+      document.querySelectorAll('.date-chip').forEach(btn => {
+        btn.classList.remove('bg-primary', 'text-on-primary', 'font-bold', 'scale-105', 'shadow-lg', 'shadow-primary/20');
+        btn.classList.add('bg-surface-container-low', 'hover:bg-surface-container-high');
+        const daySpan = btn.children[0];
+        const numSpan = btn.children[1];
+        if (daySpan) {
+          daySpan.classList.remove('text-on-primary');
+          daySpan.classList.add('text-on-surface-variant');
+        }
+        if (numSpan) {
+          numSpan.classList.remove('text-on-primary');
+          numSpan.classList.add('text-on-surface');
+        }
+      });
+
+      el.classList.add('bg-primary', 'text-on-primary', 'font-bold', 'scale-105', 'shadow-lg', 'shadow-primary/20');
+      el.classList.remove('bg-surface-container-low', 'hover:bg-surface-container-high');
+      const daySpan = el.children[0];
+      const numSpan = el.children[1];
+      if (daySpan) {
+        daySpan.classList.add('text-on-primary');
+        daySpan.classList.remove('text-on-surface-variant');
+      }
+      if (numSpan) {
+        numSpan.classList.add('text-on-primary');
+        numSpan.classList.remove('text-on-surface');
+      }
+
+      selectedDateStr = dateText + ' 2024';
+      document.getElementById('summary-datetime').textContent = selectedDateStr;
+    }
+
+    function selectTime(el, timeVal) {
+      document.querySelectorAll('.time-slot').forEach(btn => {
+        btn.classList.remove('bg-primary', 'text-on-primary', 'font-bold', 'shadow-md');
+        btn.classList.add('bg-surface-container-low', 'text-on-surface');
+      });
+
+      el.classList.add('bg-primary', 'text-on-primary', 'font-bold', 'shadow-md');
+      el.classList.remove('bg-surface-container-low', 'text-on-surface');
+
+      selectedTimeStr = timeVal;
+      document.getElementById('summary-slot').textContent = timeVal + ' h';
+    }
+
+    function confirmAppointment() {
+      const toast = document.getElementById('booking-toast');
+      if (toast) {
+        toast.classList.remove('hidden');
+        setTimeout(() => {
+          toast.classList.add('hidden');
+        }, 5000);
+      }
+    }
+  </script>
+</div></main><footer class="w-full bg-surface-container-lowest text-on-surface-variant mt-space-xl"><div class="max-w-7xl mx-auto px-margin-mobile md:px-gutter lg:px-margin py-space-xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-lg mb-space-xl"><div class="flex flex-col gap-space-sm"><div class="flex items-center gap-space-sm mb-space-xs"><img alt="Logo Barbería J&amp;M" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1UFc8AmgCkSLQGgWiKh726Z0ADgNMFHrSSkjrhaZIbbR92jiv3MQ36fo-gGcbCBq0CrK1wKdaIedNTCvq_OiAyD_0n2pjRnAE37F84MBwCrYwwF004u7fo41uSyLYct8IMvissGxPp-zv6Rt6whnCJlf1TIU6Ep6S2Noz9WIfL_dM6JXogq3FeLZ0MqlMQHesfKb8Cte_x2kNaChj2qq7x2-p4cWpG9hDNwpIbsR1LypAskSHc0NO0dIPd8"/><span class="font-label-lg text-label-lg tracking-widest text-on-surface uppercase">Barbería J&amp;M</span></div><p class="font-body-sm text-body-sm text-on-surface-variant">Atelier de cuidado masculino contemporáneo y barbería de autor en el corazón de Valencia.</p><div class="flex items-center gap-space-sm text-primary mt-space-xs"><a class="p-space-xs rounded bg-surface-container hover:bg-surface-container-high transition-colors text-primary" href="#"><span class="material-symbols-outlined text-[20px]">photo_camera</span></a><a class="p-space-xs rounded bg-surface-container hover:bg-surface-container-high transition-colors text-primary" href="#"><span class="material-symbols-outlined text-[20px]">public</span></a><a class="p-space-xs rounded bg-surface-container hover:bg-surface-container-high transition-colors text-primary" href="#"><span class="material-symbols-outlined text-[20px]">videocam</span></a></div></div><div class="flex flex-col gap-space-xs"><span class="font-label-md text-label-md uppercase text-primary tracking-wider mb-space-xs">Ubicación</span><div class="flex items-start gap-space-xs"><span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">location_on</span><span class="font-body-sm text-body-sm text-on-surface">C/ de Pintor Stolz, 30<br/>46018 Valencia, España</span></div></div><div class="flex flex-col gap-space-xs"><span class="font-label-md text-label-md uppercase text-primary tracking-wider mb-space-xs">Horario de Apertura</span><div class="font-body-sm text-body-sm space-y-space-xs text-on-surface"><div><span class="text-on-surface-variant block">Lunes a Viernes</span>09:30 - 20:30</div><div><span class="text-on-surface-variant block">Sábados</span>09:00 - 15:00</div><div><span class="text-on-surface-variant block">Domingos</span><span class="text-error">Cerrado</span></div></div></div><div class="flex flex-col gap-space-xs"><span class="font-label-md text-label-md uppercase text-primary tracking-wider mb-space-xs">Contacto</span><div class="flex items-center gap-space-xs mb-space-xs"><span class="material-symbols-outlined text-primary text-[20px] shrink-0">call</span><a class="font-body-sm text-body-sm text-on-surface hover:text-primary transition-colors" href="tel:+34963002488">+34 963 00 24 88</a></div><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary text-[20px] shrink-0">mail</span><a class="font-body-sm text-body-sm text-on-surface hover:text-primary transition-colors" href="mailto:info@barberiajm.es">info@barberiajm.es</a></div></div></div><div class="pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md"><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest text-center md:text-left">© 2024 Barbería de Autor J&amp;M Valencia. Todos los derechos reservados.</span><div class="flex items-center gap-space-lg font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant"><a class="hover:text-primary transition-colors" href="#">Aviso Legal</a><a class="hover:text-primary transition-colors" href="#">Privacidad</a><a class="hover:text-primary transition-colors" href="#">Términos</a></div></div></div></footer></body></html>
